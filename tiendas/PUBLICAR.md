@@ -1,0 +1,40 @@
+# Qué falta para publicar
+
+## 1. Rellenar y publicar esta web
+- [ ] Completa `datos.json` y ejecuta `node build.mjs`. Lo que falte sale marcado en amarillo.
+- [ ] En GitHub: Settings → Pages → rama `main`, carpeta `/docs`.
+- [ ] Pide a un abogado que revise la privacidad y los términos.
+
+## 2. Terminar la app
+- [ ] Enlaces a Privacidad y Términos dentro de la app: en Perfil y en la pantalla de Premium. Lo exigen Apple y Google.
+- [ ] Botón «Eliminar mis datos» y código de usuario en Perfil. La web ya los explica, pero **la app todavía no los tiene**.
+- [ ] Compra real con RevenueCat. Ahora es simulada.
+- [ ] Quitar el bloque «Versión de prueba» de Perfil.
+- [ ] Sacar la clave de la API de la app, guardarla en el servidor y cambiarla.
+- [ ] Publicar el servidor de avisos.
+- [ ] Generar el `.aab` para Google Play y la versión de iPhone. La APK solo sirve para probar.
+- [ ] Probar en un Android y en un iPhone reales.
+
+## 3. Permisos sobre los datos
+- [ ] **Precios, nombres y fotos de las navieras.** Apple puede pedir la autorización por escrito (norma 5.2.2). Es el mayor riesgo de rechazo. Sin permiso para las fotos, la app puede usar solo sus dibujos, como en estas capturas.
+
+## 4. Apple
+- [ ] Cuenta de Apple Developer (99 $ al año) y contrato de apps de pago con datos fiscales y bancarios.
+- [ ] Ficha: `ficha-es.md` y `ficha-en.md`. Formularios: `formularios.md`.
+- [ ] Capturas: `*-iphone-*` (1320 × 2868) y `*-ipad-*` (2064 × 2752). Las de iPad hacen falta porque la app admite iPad.
+- [ ] Crear la suscripción y enviarla a revisión junto con la primera versión.
+
+## 5. Google
+- [ ] Cuenta de Play Console (25 $, pago único) con identidad verificada, y perfil de pagos.
+- [ ] **Si la cuenta es personal y posterior al 13 de noviembre de 2023:** prueba cerrada con 12 personas durante 14 días seguidos antes de poder publicar.
+- [ ] Capturas `*-android-*` (1080 × 1920), icono `icono-google-512.png` y `portada-google-*.png` (1024 × 500).
+- [ ] Rellenar «Contenido de la app» con `formularios.md`.
+
+## Normas consultadas el 22 de diciembre de 2026
+- [Normas de revisión de Apple](https://developer.apple.com/app-store/review/guidelines/) (3.1.2, 5.1.1 y 5.2.2)
+- [Suscripciones en el App Store](https://developer.apple.com/app-store/subscriptions/)
+- [Tamaños de captura de Apple](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/)
+- [Datos de usuario en Google Play](https://support.google.com/googleplay/android-developer/answer/10144311)
+- [Eliminación de cuentas en Google Play](https://support.google.com/googleplay/android-developer/answer/13327111)
+- [Gráficos de la ficha de Google Play](https://support.google.com/googleplay/android-developer/answer/9866151)
+- [Prueba cerrada de Google Play](https://support.google.com/googleplay/android-developer/answer/14151465)

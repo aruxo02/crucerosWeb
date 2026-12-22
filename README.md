@@ -1,2 +1,16 @@
 # crucerosWeb
-Página web del proyecto de cruceros
+Página web del proyecto de cruceros: presentación de la app, documentos legales y material para App Store y Google Play.
+
+- `datos.json`: tus datos y los enlaces a las tiendas. Es lo único que hay que rellenar.
+- `src/`: textos en español (`es.mjs`) e inglés (`en.mjs`), estilos e imágenes.
+- `docs/`: la web generada. No la edites a mano.
+- `tiendas/`: fichas, formularios, capturas y la lista [PUBLICAR.md](tiendas/PUBLICAR.md).
+
+## Cambiar algo
+1. Edita `datos.json` o los textos de `src/`.
+2. Ejecuta `node build.mjs` (solo necesita Node, sin instalar nada).
+3. Sube los cambios, incluida la carpeta `docs/`.
+
+Cuando pongas `appStore` y `googlePlay` en `datos.json`, los botones «Próximamente» pasan a ser enlaces.
+
+**Este repositorio es público:** no guardes aquí claves ni contraseñas. Lo que pongas en `datos.json` se verá en la web.
