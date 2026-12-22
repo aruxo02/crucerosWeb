@@ -34,7 +34,7 @@ ${c.tiendas}
 <details><summary>¿Puedo reservar desde la app?</summary><p>No. La app te lleva a la web de la naviera y allí haces la reserva. El precio que vale es el que te enseña la naviera al reservar.</p></details>
 <details><summary>¿Tengo que crear una cuenta?</summary><p>No. No pedimos nombre, correo ni contraseña.</p></details>
 <details><summary>¿Los precios incluyen las tasas?</summary><p>Cuando la naviera las publica, las sumamos al total. Si no, la app pone «Tasas no incluidas».</p></details>
-<details><summary>¿En qué idiomas está?</summary><p>En 15, entre ellos español, inglés, francés, alemán, italiano, portugués, árabe, chino y japonés. La app usa el idioma de tu móvil.</p></details>
+<details><summary>¿En qué idiomas está?</summary><p>En 26, entre ellos español, inglés, francés, alemán, italiano, portugués, polaco, neerlandés, árabe, chino y japonés. La app usa el idioma de tu móvil.</p></details>
 </section>
 <div class="cierre"><h2>Tu próximo viaje, al precio que esperabas</h2>${c.tiendas}</div>`,
     },
