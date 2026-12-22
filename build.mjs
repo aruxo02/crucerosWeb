@@ -1,4 +1,4 @@
-// Genera la web en docs/ a partir de datos.json y src/. Sin dependencias: node build.mjs
+// Genera la web en la carpeta principal (la que publica GitHub Pages) a partir de datos.json y src/. Sin dependencias: node build.mjs
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import es from './src/es.mjs';
@@ -12,10 +12,10 @@ const faltan = Object.keys(FALTA).filter(k => !d[k]);
 const barco = readFileSync('src/img/barco.svg', 'utf8');
 const L = { es, en };
 
-rmSync('docs', { recursive: true, force: true });
-mkdirSync('docs/en', { recursive: true });
-for (const x of ['estilos.css', 'fuentes', 'img']) cpSync(`src/${x}`, `docs/${x}`, { recursive: true });
-writeFileSync('docs/.nojekyll', '');
+for (const x of ['en', 'fuentes', 'img']) rmSync(x, { recursive: true, force: true });
+mkdirSync('en');
+for (const x of ['estilos.css', 'fuentes', 'img']) cpSync(`src/${x}`, x, { recursive: true });
+writeFileSync('.nojekyll', '');
 
 for (const [lang, t] of Object.entries(L)) {
   const i = lang === 'es' ? 0 : 1, raiz = i ? '../' : '', otro = L[i ? 'es' : 'en'];
@@ -60,11 +60,11 @@ ${legal ? `<h1>${p.titulo}</h1>\n${p.fecha ? `<p class="fecha">${t.actualizado} 
 </body>
 </html>
 `;
-    const f = `docs/${i ? 'en/' : ''}${p.archivo}`;
+    const f = `${i ? 'en/' : ''}${p.archivo}`;
     mkdirSync(dirname(f), { recursive: true });
     writeFileSync(f, html);
   }
 }
-console.log('Web generada en docs/.');
+console.log('Web generada.');
 for (const k of ['nif', 'direccion']) if (!d[k]) console.log(`Sin ${k}: no saldrá en el aviso legal.`);
 if (faltan.length) console.log('Faltan datos en datos.json:', faltan.join(', '));

@@ -3,7 +3,7 @@
 ## 1. Rellenar y publicar esta web
 - [x] Titular, país, correo y alojamiento, tomados de la web de Biblia de Jerusalén y del servidor de la API.
 - [ ] NIF y dirección en `datos.json`: pregunta a tu abogado o gestor si debes publicarlos al cobrar una suscripción. Después, `node build.mjs`.
-- [ ] En GitHub: Settings → Pages → rama `main`, carpeta `/docs`.
+- [x] Web publicada en https://aruxo02.github.io/crucerosWeb/ (rama `main`, carpeta principal).
 - [ ] Pide a un abogado que revise la privacidad y los términos.
 
 ## 2. Terminar la app

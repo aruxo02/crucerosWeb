@@ -3,13 +3,13 @@ Página web de Cruisely, la app de precios de cruceros: presentación de la app,
 
 - `datos.json`: tus datos y los enlaces a las tiendas. Es lo único que hay que rellenar.
 - `src/`: textos en español (`es.mjs`) e inglés (`en.mjs`), estilos e imágenes.
-- `docs/`: la web generada. No la edites a mano.
+- Los `.html` de la carpeta principal, `en/`, `img/` y `fuentes/`: la web generada. No los edites a mano.
 - `tiendas/`: fichas, formularios, capturas y la lista [PUBLICAR.md](tiendas/PUBLICAR.md).
 
 ## Cambiar algo
 1. Edita `datos.json` o los textos de `src/`.
 2. Ejecuta `node build.mjs` (solo necesita Node, sin instalar nada).
-3. Sube los cambios, incluida la carpeta `docs/`.
+3. Sube los cambios a `main`. GitHub publica la web en uno o dos minutos.
 
 Cuando pongas `appStore` y `googlePlay` en `datos.json`, los botones «Próximamente» pasan a ser enlaces.
 
