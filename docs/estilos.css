@@ -42,7 +42,7 @@ section.bloque{max-width:1072px;margin:auto;padding:92px 24px 0}
 .fila p{color:#33495C;font-size:18px;max-width:27em;margin:14px 0 0}
 .toma{height:440px;overflow:hidden;border-radius:28px;background:linear-gradient(#CFE0EC,#F8E7DD);padding:36px 36px 0}
 .toma img{width:min(300px,100%);margin:auto;border-radius:26px 26px 0 0;box-shadow:0 12px 40px rgba(20,40,58,.2)}
-.toma.abajo{display:flex;align-items:flex-end;padding:0 36px 36px}.toma.abajo img{border-radius:0 0 26px 26px}
+.toma.abajo{display:flex;align-items:flex-end;padding:0 36px 36px}.toma.abajo img{margin:0 auto;flex:none;border-radius:0 0 26px 26px}
 table{width:100%;border-collapse:collapse;margin-top:28px;background:#fff;border-radius:20px;overflow:hidden}
 th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--linea);vertical-align:top}
 tr:last-child>*{border-bottom:0}
