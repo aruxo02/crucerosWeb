@@ -4,7 +4,7 @@
 
 **Nombre (30)**
 ```
-Cruises: Price Alerts
+Cruisely: Cruise Price Alerts
 ```
 **Subtítulo (30)**
 ```
@@ -23,7 +23,7 @@ cruise,ship,deal,cabin,tracker,drop,caribbean,mediterranean,alaska,vacation,trav
 
 **Nombre (30)**
 ```
-Cruises: Price Alerts
+Cruisely: Cruise Price Alerts
 ```
 **Descripción breve (80)**
 ```
@@ -54,7 +54,7 @@ We don’t ask for a name, an email or a password. There are no ads.
 FREE
 Search as much as you like and follow 1 option.
 
-CRUISES PREMIUM
+CRUISELY PREMIUM
 • Follow unlimited options.
 • Get a push notification when the price goes up or down.
 • Up to 6 months of price chart.
@@ -63,7 +63,7 @@ CRUISES PREMIUM
 
 Premium is a monthly subscription that renews automatically. You see the price before you pay, and it is charged to your store account. You can cancel in your subscription settings at least 24 hours before the period ends.
 
-Cruises is an independent app, not affiliated with the cruise lines.
+Cruisely is an independent app, not affiliated with the cruise lines.
 
 Terms of use: https://aruxo02.github.io/crucerosWeb/en/terms.html
 Privacy: https://aruxo02.github.io/crucerosWeb/en/privacy.html

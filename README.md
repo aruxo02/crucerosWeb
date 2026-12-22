@@ -1,5 +1,5 @@
 # crucerosWeb
-Página web del proyecto de cruceros: presentación de la app, documentos legales y material para App Store y Google Play.
+Página web de Cruisely, la app de precios de cruceros: presentación de la app, documentos legales y material para App Store y Google Play.
 
 - `datos.json`: tus datos y los enlaces a las tiendas. Es lo único que hay que rellenar.
 - `src/`: textos en español (`es.mjs`) e inglés (`en.mjs`), estilos e imágenes.

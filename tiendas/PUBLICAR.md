@@ -16,7 +16,8 @@
 - [ ] Generar el `.aab` para Google Play y la versión de iPhone. La APK solo sirve para probar.
 - [ ] Probar en un Android y en un iPhone reales.
 
-## 3. Permisos sobre los datos
+## 3. Nombre y permisos
+- [ ] **Marca «Cruisely»:** búscala en [TMview](https://www.tmdn.org/tmview/). Existe una web de cruceros llamada Cruisely.net.
 - [ ] **Precios, nombres y fotos de las navieras.** Apple puede pedir la autorización por escrito (norma 5.2.2). Es el mayor riesgo de rechazo. Sin permiso para las fotos, la app puede usar solo sus dibujos, como en estas capturas.
 
 ## 4. Apple

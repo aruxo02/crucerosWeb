@@ -6,7 +6,7 @@ Copia cada texto en su casilla. Los límites son los de cada tienda.
 
 **Nombre (30)**
 ```
-Cruceros: precios y avisos
+Cruisely: precios de cruceros
 ```
 **Subtítulo (30)**
 ```
@@ -25,7 +25,7 @@ crucero,naviera,oferta,camarote,barco,caribe,mediterráneo,fiordos,viaje,vacacio
 
 **Nombre (30)**
 ```
-Cruceros: precios y avisos
+Cruisely: precios de cruceros
 ```
 **Descripción breve (80)**
 ```
@@ -56,7 +56,7 @@ No pedimos nombre, correo ni contraseña. No hay publicidad.
 GRATIS
 Busca todo lo que quieras y sigue 1 opción.
 
-CRUCEROS PREMIUM
+CRUISELY PREMIUM
 • Sigue opciones sin límite.
 • Recibe una notificación en el móvil cuando el precio suba o baje.
 • Hasta 6 meses de gráfica.
@@ -65,7 +65,7 @@ CRUCEROS PREMIUM
 
 Premium es una suscripción mensual que se renueva sola. El precio aparece antes de pagar y se carga en tu cuenta de la tienda. Puedes cancelarla en los ajustes de suscripciones, al menos 24 horas antes de que acabe el periodo.
 
-Cruceros es una app independiente, sin relación con las navieras.
+Cruisely es una app independiente, sin relación con las navieras.
 
 Términos de uso: https://aruxo02.github.io/crucerosWeb/terminos.html
 Privacidad: https://aruxo02.github.io/crucerosWeb/privacidad.html

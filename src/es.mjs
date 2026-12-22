@@ -1,11 +1,11 @@
 const mar = '<svg class="mar" viewBox="0 0 1200 104" preserveAspectRatio="none" aria-hidden="true"><path fill="#A9C6DC" d="M0 22Q150 0 300 22T600 22T900 22T1200 22V104H0Z"/><path fill="#7FA9C8" d="M0 46Q150 66 300 46T600 46T900 46T1200 46V104H0Z"/><path fill="#5C8FB5" d="M0 76Q150 60 300 76T600 76T900 76T1200 76V104H0Z"/></svg>';
 
 export default {
-  marca: 'Cruceros', ayuda: 'Ayuda', saltar: 'Ir al contenido', descargar: 'Descargar en', pronto: 'Próximamente', actualizado: 'Última actualización:',
-  pie: 'Cruceros es una app independiente. No es una naviera ni una agencia de viajes, y no tiene relación con las compañías que aparecen en ella. Las marcas pertenecen a sus propietarios.',
+  marca: 'Cruisely', ayuda: 'Ayuda', saltar: 'Ir al contenido', descargar: 'Descargar en', pronto: 'Próximamente', actualizado: 'Última actualización:',
+  pie: 'Cruisely es una app independiente. No es una naviera ni una agencia de viajes, y no tiene relación con las compañías que aparecen en ella. Las marcas pertenecen a sus propietarios.',
   paginas: {
     inicio: {
-      archivo: 'index.html', titulo: 'Cruceros: sigue el precio de tu crucero', resumen: 'Busca entre miles de salidas, sigue el camarote que te gusta y entérate cuando cambie de precio. Para iPhone y Android.',
+      archivo: 'index.html', titulo: 'Cruisely: sigue el precio de tu crucero', resumen: 'Busca entre miles de salidas, sigue el camarote que te gusta y entérate cuando cambie de precio. Para iPhone y Android.',
       html: c => `<div class="portada"><div class="dentro"><div class="izq">
 <h1>Sigue el precio de tu crucero</h1>
 <p class="lema">Elige el crucero y el camarote. Cuando suba o baje de precio, te avisamos.</p>
@@ -39,8 +39,8 @@ ${c.tiendas}
 <div class="cierre"><h2>Tu próximo viaje, al precio que esperabas</h2>${c.tiendas}</div>`,
     },
     privacidad: {
-      archivo: 'privacidad.html', titulo: 'Política de privacidad', corto: 'Privacidad', fecha: true, resumen: 'Qué datos usa la app Cruceros, para qué, con quién se comparten y cómo borrarlos.',
-      html: c => `<p>Esta política explica qué datos trata la app Cruceros para iPhone y Android, y esta web.</p>
+      archivo: 'privacidad.html', titulo: 'Política de privacidad', corto: 'Privacidad', fecha: true, resumen: 'Qué datos usa la app Cruisely, para qué, con quién se comparten y cómo borrarlos.',
+      html: c => `<p>Esta política explica qué datos trata la app Cruisely para iPhone y Android, y esta web.</p>
 <div class="caja"><p><strong>En pocas palabras:</strong> no te pedimos nombre, correo ni teléfono. No hay publicidad ni herramientas de análisis, y no vendemos datos. Guardamos lo necesario para seguir tus cruceros, enviarte avisos y comprobar tu suscripción.</p></div>
 <h2>Quién es responsable</h2>
 <p>${c.quien}. Para cualquier asunto de privacidad: ${c.correo}.</p>
@@ -74,9 +74,9 @@ ${c.tiendas}
 <h2>Cambios</h2><p>Si cambiamos esta política, publicaremos aquí la nueva versión con su fecha. Si el cambio es importante, te avisaremos en la app.</p>`,
     },
     terminos: {
-      archivo: 'terminos.html', titulo: 'Términos de uso', corto: 'Términos', fecha: true, resumen: 'Condiciones de uso de la app Cruceros y de la suscripción Premium.',
-      html: c => `<p>Estos términos son un acuerdo entre tú y ${c.v('titular')} (${c.v('pais')}) sobre el uso de la app Cruceros. Al usarla, los aceptas.</p>
-<h2>Qué hace la app</h2><p>Cruceros reúne precios publicados por las navieras, te deja seguirlos y te avisa cuando cambian. No es una naviera ni una agencia de viajes, no vende cruceros y no cobra comisión por ellos. La reserva la haces con la naviera, con sus condiciones.</p>
+      archivo: 'terminos.html', titulo: 'Términos de uso', corto: 'Términos', fecha: true, resumen: 'Condiciones de uso de la app Cruisely y de la suscripción Premium.',
+      html: c => `<p>Estos términos son un acuerdo entre tú y ${c.v('titular')} (${c.v('pais')}) sobre el uso de la app Cruisely. Al usarla, los aceptas.</p>
+<h2>Qué hace la app</h2><p>Cruisely reúne precios publicados por las navieras, te deja seguirlos y te avisa cuando cambian. No es una naviera ni una agencia de viajes, no vende cruceros y no cobra comisión por ellos. La reserva la haces con la naviera, con sus condiciones.</p>
 <h2>Los precios son orientativos</h2>
 <ul><li>Pueden cambiar o agotarse entre una comprobación y la siguiente. Vale el que te enseñe la naviera al reservar.</li>
 <li>Se muestran por persona en camarote para dos. El total para una persona, o para tres o más, es una estimación.</li>
@@ -84,7 +84,7 @@ ${c.tiendas}
 <li>El consejo «¿Reservo ya o espero?» se basa en precios anteriores y no garantiza lo que pasará.</li>
 <li>Los avisos pueden retrasarse o no llegar por causas ajenas a nosotros, como la conexión o los ajustes del móvil.</li></ul>
 <h2>Suscripción Premium</h2>
-<ul><li><strong>Qué es:</strong> Cruceros Premium, una suscripción de un mes que se renueva sola.</li>
+<ul><li><strong>Qué es:</strong> Cruisely Premium, una suscripción de un mes que se renueva sola.</li>
 <li><strong>Qué incluye:</strong> seguir opciones sin límite, notificaciones en el móvil, hasta 6 meses de gráfica, consejo de reserva y comparador de hasta 3 cruceros.</li>
 <li><strong>Precio:</strong> 3 $ al mes o su equivalente. El importe exacto, en tu moneda, aparece antes de confirmar.</li>
 <li><strong>Cobro:</strong> se carga en tu cuenta de Apple o Google al confirmar la compra.</li>
@@ -100,15 +100,15 @@ ${c.tiendas}
 <h2>Contacto</h2><p>${c.quien}. ${c.correo}.</p>`,
     },
     aviso: {
-      archivo: 'aviso-legal.html', titulo: 'Aviso legal', resumen: 'Datos del titular de la app Cruceros y de esta web.',
+      archivo: 'aviso-legal.html', titulo: 'Aviso legal', resumen: 'Datos del titular de la app Cruisely y de esta web.',
       html: c => `<ul><li><strong>Titular:</strong> ${c.v('titular')}</li>${c.d.nif ? `<li><strong>NIF:</strong> ${c.esc(c.d.nif)}</li>` : ''}<li><strong>País:</strong> ${c.v('pais')}</li>${c.d.direccion ? `<li><strong>Dirección:</strong> ${c.esc(c.d.direccion)}</li>` : ''}<li><strong>Correo:</strong> ${c.correo}</li></ul>
-<p>Esta web presenta la app Cruceros y publica sus documentos legales. Los precios de las capturas eran reales el día en que se hicieron y pueden haber cambiado.</p>
+<p>Esta web presenta la app Cruisely y publica sus documentos legales. Los precios de las capturas eran reales el día en que se hicieron y pueden haber cambiado.</p>
 <p>App Store y iPhone son marcas de Apple Inc. Google Play y Android son marcas de Google LLC. Las marcas de las navieras pertenecen a sus propietarios. Ninguna de estas empresas patrocina la app.</p>`,
     },
     soporte: {
-      archivo: 'soporte.html', titulo: 'Ayuda y contacto', corto: 'Ayuda', resumen: 'Ayuda con los avisos, la suscripción Premium y los precios de la app Cruceros.',
+      archivo: 'soporte.html', titulo: 'Ayuda y contacto', corto: 'Ayuda', resumen: 'Ayuda con los avisos, la suscripción Premium y los precios de la app Cruisely.',
       html: c => `<p>Escríbenos a ${c.correo}. Cuéntanos qué móvil tienes y en qué pantalla estabas; una captura ayuda mucho.</p>
-<h2>No me llegan los avisos</h2><p>Las notificaciones son parte de Premium. Comprueba en Perfil que están activadas y, en los ajustes del móvil, que Cruceros tiene permiso para enviarlas. En Android, quita la app del ahorro de batería.</p>
+<h2>No me llegan los avisos</h2><p>Las notificaciones son parte de Premium. Comprueba en Perfil que están activadas y, en los ajustes del móvil, que Cruisely tiene permiso para enviarlas. En Android, quita la app del ahorro de batería.</p>
 <h2>El precio no coincide con el de la naviera</h2><p>El precio puede cambiar entre dos comprobaciones. Mira también si la app dice «Tasas no incluidas» y si la web de la naviera está en la misma moneda. Vale el precio de la naviera.</p>
 <h2>He pagado y no tengo Premium</h2><p>Abre Premium y pulsa «Restaurar compra», con la misma cuenta de Apple o Google con la que pagaste. Si sigue igual, escríbenos.</p>
 <h2>Quiero cancelar Premium</h2><p>Se cancela en la tienda: <a href="https://apps.apple.com/account/subscriptions">suscripciones del App Store</a> o <a href="https://play.google.com/store/account/subscriptions">suscripciones de Google Play</a>. Desinstalar la app no la cancela.</p>
@@ -116,9 +116,9 @@ ${c.tiendas}
 <h2>Quiero borrar mis datos</h2><p>Sigue los pasos de <a href="${c.eliminar}">Eliminar mis datos</a>.</p>`,
     },
     eliminar: {
-      archivo: 'eliminar-datos.html', titulo: 'Eliminar mis datos', resumen: 'Cómo borrar tu cuenta anónima y los datos de la app Cruceros.',
-      html: c => `<p>Cruceros crea una cuenta anónima en tu móvil, sin nombre ni correo. Puedes borrarla, con todos sus datos, de dos formas.</p>
-<h2>Desde la app</h2><ol><li>Abre Cruceros y entra en <strong>Perfil</strong>.</li><li>Pulsa <strong>Eliminar mis datos</strong>.</li><li>Confirma. El borrado es inmediato y no se puede deshacer.</li></ol>
+      archivo: 'eliminar-datos.html', titulo: 'Eliminar mis datos', resumen: 'Cómo borrar tu cuenta anónima y los datos de la app Cruisely.',
+      html: c => `<p>Cruisely crea una cuenta anónima en tu móvil, sin nombre ni correo. Puedes borrarla, con todos sus datos, de dos formas.</p>
+<h2>Desde la app</h2><ol><li>Abre Cruisely y entra en <strong>Perfil</strong>.</li><li>Pulsa <strong>Eliminar mis datos</strong>.</li><li>Confirma. El borrado es inmediato y no se puede deshacer.</li></ol>
 <h2>Por correo</h2><p>Escribe a ${c.correo} con el asunto «Eliminar mis datos» e incluye el <strong>código de usuario</strong> que aparece en Perfil. Lo necesitamos para saber qué datos son tuyos, porque no guardamos tu nombre. Lo haremos en un máximo de 30 días y te lo confirmaremos.</p>
 <h2>Qué se borra</h2><ul><li>Tu identificador y la clave de la instalación.</li><li>Los cruceros que sigues y tus avisos.</li><li>El código de notificaciones y el idioma.</li></ul>
 <h2>Qué puede conservarse</h2><p>Los registros de compra que tengan Apple, Google o RevenueCat, y los que nos exijan las normas fiscales, durante el plazo que marque la ley.</p>

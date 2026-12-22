@@ -66,7 +66,7 @@ En los dos cuestionarios: sin violencia, sexo, drogas, apuestas, lenguaje ofensi
 | ID del producto | `premium_monthly` |
 | Duración | 1 mes, renovable |
 | Precio base | 2,99 $ o 3,00 $, según lo que ofrezca la tienda |
-| Nombre | Cruceros Premium / Cruises Premium |
+| Nombre | Cruisely Premium |
 | Descripción | Sigue cruceros sin límite y recibe avisos / Unlimited tracking and price alerts |
 | Derecho en RevenueCat | `premium` |
 

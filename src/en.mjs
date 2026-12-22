@@ -1,11 +1,11 @@
 import { mar } from './es.mjs';
 
 export default {
-  marca: 'Cruises', ayuda: 'Help', saltar: 'Skip to content', descargar: 'Download on', pronto: 'Coming soon', actualizado: 'Last updated:',
-  pie: 'Cruises is an independent app. It is not a cruise line or a travel agency, and it is not affiliated with the companies shown in it. Trademarks belong to their owners.',
+  marca: 'Cruisely', ayuda: 'Help', saltar: 'Skip to content', descargar: 'Download on', pronto: 'Coming soon', actualizado: 'Last updated:',
+  pie: 'Cruisely is an independent app. It is not a cruise line or a travel agency, and it is not affiliated with the companies shown in it. Trademarks belong to their owners.',
   paginas: {
     inicio: {
-      archivo: 'index.html', titulo: 'Cruises: track the price of your cruise', resumen: 'Search thousands of sailings, follow the cabin you like and find out when its price changes. For iPhone and Android.',
+      archivo: 'index.html', titulo: 'Cruisely: track the price of your cruise', resumen: 'Search thousands of sailings, follow the cabin you like and find out when its price changes. For iPhone and Android.',
       html: c => `<div class="portada"><div class="dentro"><div class="izq">
 <h1>Track the price of your cruise</h1>
 <p class="lema">Pick a cruise and a cabin. When the price goes up or down, we tell you.</p>
@@ -39,8 +39,8 @@ ${c.tiendas}
 <div class="cierre"><h2>Your next trip, at the price you were waiting for</h2>${c.tiendas}</div>`,
     },
     privacidad: {
-      archivo: 'privacy.html', titulo: 'Privacy policy', corto: 'Privacy', fecha: true, resumen: 'What data the Cruises app uses, why, who it is shared with and how to delete it.',
-      html: c => `<p>This policy explains what data is handled by the Cruises app (called “Cruceros” in Spanish) for iPhone and Android, and by this website.</p>
+      archivo: 'privacy.html', titulo: 'Privacy policy', corto: 'Privacy', fecha: true, resumen: 'What data the Cruisely app uses, why, who it is shared with and how to delete it.',
+      html: c => `<p>This policy explains what data is handled by the Cruisely app for iPhone and Android, and by this website.</p>
 <div class="caja"><p><strong>In short:</strong> we don’t ask for your name, email or phone number. There are no ads or analytics tools, and we don’t sell data. We keep what we need to follow your cruises, send you alerts and check your subscription.</p></div>
 <h2>Who is responsible</h2>
 <p>${c.quien}. For any privacy matter: ${c.correo}.</p>
@@ -74,9 +74,9 @@ ${c.tiendas}
 <h2>Changes</h2><p>If we change this policy, we will publish the new version here with its date. If the change is significant, we will tell you in the app.</p>`,
     },
     terminos: {
-      archivo: 'terms.html', titulo: 'Terms of use', corto: 'Terms', fecha: true, resumen: 'Terms for using the Cruises app and the Premium subscription.',
-      html: c => `<p>These terms are an agreement between you and ${c.v('titular')} (${c.v('pais')}) on the use of the Cruises app (called “Cruceros” in Spanish). By using it, you accept them.</p>
-<h2>What the app does</h2><p>Cruises gathers prices published by cruise lines, lets you follow them and tells you when they change. It is not a cruise line or a travel agency, it doesn’t sell cruises and it takes no commission on them. You book with the cruise line, on its terms.</p>
+      archivo: 'terms.html', titulo: 'Terms of use', corto: 'Terms', fecha: true, resumen: 'Terms for using the Cruisely app and the Premium subscription.',
+      html: c => `<p>These terms are an agreement between you and ${c.v('titular')} (${c.v('pais')}) on the use of the Cruisely app. By using it, you accept them.</p>
+<h2>What the app does</h2><p>Cruisely gathers prices published by cruise lines, lets you follow them and tells you when they change. It is not a cruise line or a travel agency, it doesn’t sell cruises and it takes no commission on them. You book with the cruise line, on its terms.</p>
 <h2>Prices are for guidance</h2>
 <ul><li>They can change or sell out between one check and the next. The price that counts is the one the cruise line shows you when you book.</li>
 <li>They are shown per person in a cabin for two. The total for one person, or for three or more, is an estimate.</li>
@@ -84,7 +84,7 @@ ${c.tiendas}
 <li>The “Book now or wait?” advice is based on past prices and doesn’t guarantee what will happen.</li>
 <li>Alerts may be delayed or not arrive for reasons beyond our control, such as your connection or phone settings.</li></ul>
 <h2>Premium subscription</h2>
-<ul><li><strong>What it is:</strong> Cruises Premium, a one-month subscription that renews automatically.</li>
+<ul><li><strong>What it is:</strong> Cruisely Premium, a one-month subscription that renews automatically.</li>
 <li><strong>What it includes:</strong> unlimited followed options, push notifications, up to 6 months of price chart, booking advice and a comparison of up to 3 cruises.</li>
 <li><strong>Price:</strong> $3 a month or the equivalent. You see the exact amount in your currency before confirming.</li>
 <li><strong>Payment:</strong> charged to your Apple or Google account when you confirm the purchase.</li>
@@ -100,15 +100,15 @@ ${c.tiendas}
 <h2>Contact</h2><p>${c.quien}. ${c.correo}.</p>`,
     },
     aviso: {
-      archivo: 'legal.html', titulo: 'Legal notice', resumen: 'Details of the owner of the Cruises app and this website.',
+      archivo: 'legal.html', titulo: 'Legal notice', resumen: 'Details of the owner of the Cruisely app and this website.',
       html: c => `<ul><li><strong>Owner:</strong> ${c.v('titular')}</li>${c.d.nif ? `<li><strong>Tax ID:</strong> ${c.esc(c.d.nif)}</li>` : ''}<li><strong>Country:</strong> ${c.v('pais')}</li>${c.d.direccion ? `<li><strong>Address:</strong> ${c.esc(c.d.direccion)}</li>` : ''}<li><strong>Email:</strong> ${c.correo}</li></ul>
-<p>This website presents the Cruises app and publishes its legal documents. The prices in the screenshots were real on the day they were taken and may have changed.</p>
+<p>This website presents the Cruisely app and publishes its legal documents. The prices in the screenshots were real on the day they were taken and may have changed.</p>
 <p>App Store and iPhone are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC. Cruise line trademarks belong to their owners. None of these companies sponsors the app.</p>`,
     },
     soporte: {
-      archivo: 'support.html', titulo: 'Help and contact', corto: 'Help', resumen: 'Help with alerts, the Premium subscription and prices in the Cruises app.',
+      archivo: 'support.html', titulo: 'Help and contact', corto: 'Help', resumen: 'Help with alerts, the Premium subscription and prices in the Cruisely app.',
       html: c => `<p>Write to ${c.correo}. Tell us which phone you have and which screen you were on; a screenshot helps a lot.</p>
-<h2>I’m not getting alerts</h2><p>Push notifications are part of Premium. Check in Profile that they are turned on and, in your phone’s settings, that Cruises is allowed to send them. On Android, exclude the app from battery saving.</p>
+<h2>I’m not getting alerts</h2><p>Push notifications are part of Premium. Check in Profile that they are turned on and, in your phone’s settings, that Cruisely is allowed to send them. On Android, exclude the app from battery saving.</p>
 <h2>The price doesn’t match the cruise line’s</h2><p>The price can change between two checks. Also see whether the app says “Taxes not included” and whether the cruise line’s website uses the same currency. The cruise line’s price is the one that counts.</p>
 <h2>I paid and don’t have Premium</h2><p>Open Premium and tap “Restore purchase”, using the same Apple or Google account you paid with. If nothing changes, write to us.</p>
 <h2>I want to cancel Premium</h2><p>You cancel in the store: <a href="https://apps.apple.com/account/subscriptions">App Store subscriptions</a> or <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>. Uninstalling the app doesn’t cancel it.</p>
@@ -116,9 +116,9 @@ ${c.tiendas}
 <h2>I want to delete my data</h2><p>Follow the steps in <a href="${c.eliminar}">Delete my data</a>.</p>`,
     },
     eliminar: {
-      archivo: 'delete-data.html', titulo: 'Delete my data', resumen: 'How to delete your anonymous account and data from the Cruises app.',
-      html: c => `<p>Cruises (“Cruceros” in Spanish) creates an anonymous account on your phone, with no name or email. You can delete it, with all its data, in two ways.</p>
-<h2>In the app</h2><ol><li>Open Cruises and go to <strong>Profile</strong>.</li><li>Tap <strong>Delete my data</strong>.</li><li>Confirm. Deletion is immediate and can’t be undone.</li></ol>
+      archivo: 'delete-data.html', titulo: 'Delete my data', resumen: 'How to delete your anonymous account and data from the Cruisely app.',
+      html: c => `<p>Cruisely creates an anonymous account on your phone, with no name or email. You can delete it, with all its data, in two ways.</p>
+<h2>In the app</h2><ol><li>Open Cruisely and go to <strong>Profile</strong>.</li><li>Tap <strong>Delete my data</strong>.</li><li>Confirm. Deletion is immediate and can’t be undone.</li></ol>
 <h2>By email</h2><p>Write to ${c.correo} with the subject “Delete my data” and include the <strong>user code</strong> shown in Profile. We need it to know which data is yours, because we don’t store your name. We will do it within 30 days and confirm it to you.</p>
 <h2>What is deleted</h2><ul><li>Your identifier and the installation’s key.</li><li>The cruises you follow and your alerts.</li><li>The push token and language.</li></ul>
 <h2>What may be kept</h2><p>Purchase records held by Apple, Google or RevenueCat, and those tax rules require us to keep, for as long as the law says.</p>
