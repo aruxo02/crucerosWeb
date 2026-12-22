@@ -43,7 +43,7 @@ ${c.tiendas}
       html: c => `<p>This policy explains what data is handled by the Cruises app (called “Cruceros” in Spanish) for iPhone and Android, and by this website.</p>
 <div class="caja"><p><strong>In short:</strong> we don’t ask for your name, email or phone number. There are no ads or analytics tools, and we don’t sell data. We keep what we need to follow your cruises, send you alerts and check your subscription.</p></div>
 <h2>Who is responsible</h2>
-<p>${c.v('titular')}, tax ID ${c.v('nif')}, ${c.v('direccion')}, ${c.v('pais')}. For any privacy matter: ${c.correo}.</p>
+<p>${c.quien}. For any privacy matter: ${c.correo}.</p>
 <h2>What data we use and why</h2>
 <div class="tabla"><table><thead><tr><th>Data</th><th>Purpose</th><th>Legal basis</th></tr></thead><tbody>
 <tr><td>Random identifier the app creates when first opened, and whether your phone is an iPhone or Android</td><td>Recognise your installation without asking for an account</td><td>Providing the service</td></tr>
@@ -68,7 +68,7 @@ ${c.tiendas}
 <h2>How we protect it</h2>
 <p>The app and the server communicate over an encrypted connection (HTTPS). Your installation’s key is kept in the phone’s secure storage, and the server only holds a hash from which it can’t be recovered.</p>
 <h2>Your rights</h2>
-<p>You can ask to access your data, correct it, delete it, take it with you, restrict its use or object to it. Write to ${c.correo}; we reply within one month at most. If you think we haven’t handled it properly, you can complain to your country’s data protection authority.</p>
+<p>You can ask to access your data, correct it, delete it, take it with you, restrict its use or object to it. Write to ${c.correo}; we reply within one month at most. If you think we haven’t handled it properly, you can complain to your country’s data protection authority (in Spain, the <a href="https://www.aepd.es">AEPD</a>).</p>
 <h2>Children</h2><p>The app is not aimed at children under 16 and we don’t knowingly collect their data. If you believe we hold a child’s data, write to us and we will delete it.</p>
 <h2>This website</h2><p>This website uses no cookies or analytics tools. The company that hosts it may log your IP address for security.</p>
 <h2>Changes</h2><p>If we change this policy, we will publish the new version here with its date. If the change is significant, we will tell you in the app.</p>`,
@@ -97,11 +97,11 @@ ${c.tiendas}
 <h2>If you download the app from the App Store</h2><p>This agreement is between you and us, not with Apple. Apple has no obligation to provide maintenance or support, and is not responsible for claims about the app. You have a non-transferable licence to use it on Apple devices you own or control, as the App Store rules allow. If the app fails to meet an applicable warranty, you can notify Apple to have the purchase price refunded. Apple and its subsidiaries are third-party beneficiaries of this agreement and may enforce it. You declare that you are not in a country embargoed by the United States or on its lists of restricted parties.</p>
 <h2>Changes and end of service</h2><p>We may update these terms; we will publish the new version here and tell you in the app if the change is significant. You can stop using the app whenever you like. If we close the service, we will announce it in advance.</p>
 <h2>Applicable law</h2><p>The law of ${c.v('pais')} applies. If you are a consumer, you keep the protection of the mandatory rules of the country where you live and can go to its courts.</p>
-<h2>Contact</h2><p>${c.v('titular')}, ${c.v('direccion')}. ${c.correo}.</p>`,
+<h2>Contact</h2><p>${c.quien}. ${c.correo}.</p>`,
     },
     aviso: {
       archivo: 'legal.html', titulo: 'Legal notice', resumen: 'Details of the owner of the Cruises app and this website.',
-      html: c => `<ul><li><strong>Owner:</strong> ${c.v('titular')}</li><li><strong>Tax ID:</strong> ${c.v('nif')}</li><li><strong>Address:</strong> ${c.v('direccion')}, ${c.v('pais')}</li><li><strong>Email:</strong> ${c.correo}</li></ul>
+      html: c => `<ul><li><strong>Owner:</strong> ${c.v('titular')}</li>${c.d.nif ? `<li><strong>Tax ID:</strong> ${c.esc(c.d.nif)}</li>` : ''}<li><strong>Country:</strong> ${c.v('pais')}</li>${c.d.direccion ? `<li><strong>Address:</strong> ${c.esc(c.d.direccion)}</li>` : ''}<li><strong>Email:</strong> ${c.correo}</li></ul>
 <p>This website presents the Cruises app and publishes its legal documents. The prices in the screenshots were real on the day they were taken and may have changed.</p>
 <p>App Store and iPhone are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC. Cruise line trademarks belong to their owners. None of these companies sponsors the app.</p>`,
     },

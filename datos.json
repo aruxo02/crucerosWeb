@@ -1,12 +1,13 @@
 {
   "web": "https://aruxo02.github.io/crucerosWeb",
   "actualizado": "2026-12-22",
-  "titular": "",
+  "titular": "López Otero",
   "nif": "",
   "direccion": "",
-  "pais": "",
-  "email": "",
-  "alojamiento": "",
+  "pais": "España",
+  "pais_en": "Spain",
+  "email": "moilopote@gmail.com",
+  "alojamiento": "Oracle Cloud",
   "appStore": "",
   "googlePlay": ""
 }

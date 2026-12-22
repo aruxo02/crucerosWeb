@@ -43,7 +43,7 @@ ${c.tiendas}
       html: c => `<p>Esta política explica qué datos trata la app Cruceros para iPhone y Android, y esta web.</p>
 <div class="caja"><p><strong>En pocas palabras:</strong> no te pedimos nombre, correo ni teléfono. No hay publicidad ni herramientas de análisis, y no vendemos datos. Guardamos lo necesario para seguir tus cruceros, enviarte avisos y comprobar tu suscripción.</p></div>
 <h2>Quién es responsable</h2>
-<p>${c.v('titular')}, NIF ${c.v('nif')}, ${c.v('direccion')}, ${c.v('pais')}. Para cualquier asunto de privacidad: ${c.correo}.</p>
+<p>${c.quien}. Para cualquier asunto de privacidad: ${c.correo}.</p>
 <h2>Qué datos usamos y para qué</h2>
 <div class="tabla"><table><thead><tr><th>Dato</th><th>Para qué</th><th>Base legal</th></tr></thead><tbody>
 <tr><td>Identificador aleatorio que la app crea al abrirse por primera vez, y si tu móvil es iPhone o Android</td><td>Reconocer tu instalación sin pedirte una cuenta</td><td>Prestar el servicio</td></tr>
@@ -68,7 +68,7 @@ ${c.tiendas}
 <h2>Cómo los protegemos</h2>
 <p>La app y el servidor se comunican con conexión cifrada (HTTPS). La clave de tu instalación se guarda en el almacén seguro del móvil, y en el servidor solo queda una huella que no permite recuperarla.</p>
 <h2>Tus derechos</h2>
-<p>Puedes pedir acceso a tus datos, corregirlos, borrarlos, llevártelos, limitar su uso u oponerte. Escríbenos a ${c.correo}; contestamos en un plazo máximo de un mes. Si crees que no lo hemos hecho bien, puedes reclamar ante la autoridad de protección de datos de tu país.</p>
+<p>Puedes pedir acceso a tus datos, corregirlos, borrarlos, llevártelos, limitar su uso u oponerte. Escríbenos a ${c.correo}; contestamos en un plazo máximo de un mes. Si crees que no lo hemos hecho bien, puedes reclamar ante la autoridad de protección de datos de tu país (en España, la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>).</p>
 <h2>Menores</h2><p>La app no está dirigida a menores de 16 años y no recogemos sus datos a sabiendas. Si crees que tenemos datos de un menor, escríbenos y los borraremos.</p>
 <h2>Esta web</h2><p>Esta web no usa cookies ni herramientas de análisis. La empresa que la aloja puede registrar tu dirección IP por seguridad.</p>
 <h2>Cambios</h2><p>Si cambiamos esta política, publicaremos aquí la nueva versión con su fecha. Si el cambio es importante, te avisaremos en la app.</p>`,
@@ -97,11 +97,11 @@ ${c.tiendas}
 <h2>Si descargas la app del App Store</h2><p>Este acuerdo es entre tú y nosotros, no con Apple. Apple no tiene obligación de dar mantenimiento ni soporte, ni responde de reclamaciones sobre la app. Tienes una licencia no transferible para usarla en los dispositivos Apple que controles, según las normas del App Store. Si la app no cumple una garantía aplicable, puedes avisar a Apple para que te devuelva el precio de compra. Apple y sus filiales son terceros beneficiarios de este acuerdo y pueden exigir su cumplimiento. Declaras que no estás en un país embargado por Estados Unidos ni en sus listas de personas restringidas.</p>
 <h2>Cambios y fin del servicio</h2><p>Podemos actualizar estos términos; publicaremos aquí la nueva versión y avisaremos en la app si el cambio es importante. Puedes dejar de usar la app cuando quieras. Si cerramos el servicio, lo anunciaremos con antelación.</p>
 <h2>Ley aplicable</h2><p>Se aplica la ley de ${c.v('pais')}. Si eres consumidor, conservas la protección de las normas obligatorias del país donde vives y puedes acudir a sus tribunales.</p>
-<h2>Contacto</h2><p>${c.v('titular')}, ${c.v('direccion')}. ${c.correo}.</p>`,
+<h2>Contacto</h2><p>${c.quien}. ${c.correo}.</p>`,
     },
     aviso: {
       archivo: 'aviso-legal.html', titulo: 'Aviso legal', resumen: 'Datos del titular de la app Cruceros y de esta web.',
-      html: c => `<ul><li><strong>Titular:</strong> ${c.v('titular')}</li><li><strong>NIF:</strong> ${c.v('nif')}</li><li><strong>Dirección:</strong> ${c.v('direccion')}, ${c.v('pais')}</li><li><strong>Correo:</strong> ${c.correo}</li></ul>
+      html: c => `<ul><li><strong>Titular:</strong> ${c.v('titular')}</li>${c.d.nif ? `<li><strong>NIF:</strong> ${c.esc(c.d.nif)}</li>` : ''}<li><strong>País:</strong> ${c.v('pais')}</li>${c.d.direccion ? `<li><strong>Dirección:</strong> ${c.esc(c.d.direccion)}</li>` : ''}<li><strong>Correo:</strong> ${c.correo}</li></ul>
 <p>Esta web presenta la app Cruceros y publica sus documentos legales. Los precios de las capturas eran reales el día en que se hicieron y pueden haber cambiado.</p>
 <p>App Store y iPhone son marcas de Apple Inc. Google Play y Android son marcas de Google LLC. Las marcas de las navieras pertenecen a sus propietarios. Ninguna de estas empresas patrocina la app.</p>`,
     },

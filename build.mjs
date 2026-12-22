@@ -6,7 +6,8 @@ import en from './src/en.mjs';
 
 const d = JSON.parse(readFileSync('datos.json', 'utf8'));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-const FALTA = { titular: ['nombre del titular', 'owner name'], nif: ['NIF', 'tax ID'], direccion: ['dirección', 'address'], pais: ['país', 'country'], email: ['correo de contacto', 'contact email'], alojamiento: ['empresa que aloja el servidor', 'server hosting company'] };
+const FALTA = { titular: ['nombre del titular', 'owner name'], pais: ['país', 'country'], email: ['correo de contacto', 'contact email'], alojamiento: ['empresa que aloja el servidor', 'server hosting company'] };
+// El NIF y la dirección solo salen si están rellenos.
 const faltan = Object.keys(FALTA).filter(k => !d[k]);
 const barco = readFileSync('src/img/barco.svg', 'utf8');
 const L = { es, en };
@@ -19,11 +20,12 @@ writeFileSync('docs/.nojekyll', '');
 for (const [lang, t] of Object.entries(L)) {
   const i = lang === 'es' ? 0 : 1, raiz = i ? '../' : '', otro = L[i ? 'es' : 'en'];
   // Un dato sin rellenar se ve marcado en la página: así no se publica un hueco sin querer.
-  const v = k => d[k] ? esc(d[k]) : `<mark>[${i ? 'missing' : 'falta'}: ${FALTA[k][i]}]</mark>`;
+  const v = k => d[k] ? esc((i && d[k + '_en']) || d[k]) : `<mark>[${i ? 'missing' : 'falta'}: ${FALTA[k][i]}]</mark>`;
   const correo = d.email ? `<a href="mailto:${esc(d.email)}">${esc(d.email)}</a>` : v('email');
   const fecha = new Date(d.actualizado + 'T12:00:00Z').toLocaleDateString(i ? 'en-GB' : 'es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   const tienda = (url, nombre) => url ? `<a class="btn" href="${esc(url)}">${t.descargar} ${nombre}</a>` : `<span class="btn pronto">${nombre}<small>${t.pronto}</small></span>`;
-  const ctx = { v, correo, fecha, raiz, barco, tiendas: `<div class="tiendas">${tienda(d.appStore, 'App Store')}${tienda(d.googlePlay, 'Google Play')}</div>`, eliminar: t.paginas.eliminar.archivo };
+  const quien = [v('titular'), d.nif && `${i ? 'tax ID' : 'NIF'} ${esc(d.nif)}`, esc(d.direccion), v('pais')].filter(Boolean).join(', ');
+  const ctx = { v, d, esc, quien, correo, fecha, raiz, barco, tiendas: `<div class="tiendas">${tienda(d.appStore, 'App Store')}${tienda(d.googlePlay, 'Google Play')}</div>`, eliminar: t.paginas.eliminar.archivo };
 
   for (const [id, p] of Object.entries(t.paginas)) {
     const url = (l, f) => `${d.web}/${l === 'en' ? 'en/' : ''}${f === 'index.html' ? '' : f}`;
@@ -64,4 +66,5 @@ ${legal ? `<h1>${p.titulo}</h1>\n${p.fecha ? `<p class="fecha">${t.actualizado} 
   }
 }
 console.log('Web generada en docs/.');
+for (const k of ['nif', 'direccion']) if (!d[k]) console.log(`Sin ${k}: no saldrá en el aviso legal.`);
 if (faltan.length) console.log('Faltan datos en datos.json:', faltan.join(', '));
