@@ -55,8 +55,7 @@ ${c.tiendas}
 </tbody></table></div>
 <p>We don’t access your location, contacts, photos, camera or microphone. We don’t see your card details: Apple or Google handle the payment. We make no automated decisions that affect you legally.</p>
 <h2>Who it is shared with</h2>
-<ul><li><strong>Apple and Google:</strong> charge the subscription and deliver notifications.</li>
-<li><strong>RevenueCat:</strong> checks whether your subscription is active. It receives your random identifier and the purchase data.</li>
+<ul><li><strong>Apple and Google:</strong> charge the subscription, tell the app whether it is active and deliver notifications.</li>
 <li><strong>Expo:</strong> sends the notifications. It receives the push token and the text of the alert.</li>
 <li><strong>${c.v('alojamiento')}:</strong> hosts our server.</li>
 <li><strong>Cruise lines:</strong> cruise photos load from their servers, which receive your IP address. If you tap “Go to cruise line”, their website opens and their policy applies.</li></ul>
@@ -121,7 +120,7 @@ ${c.tiendas}
 <h2>In the app</h2><ol><li>Open Cruisely and go to <strong>Profile</strong>.</li><li>Tap <strong>Delete my data</strong>.</li><li>Confirm. Deletion is immediate and can’t be undone.</li></ol>
 <h2>By email</h2><p>Write to ${c.correo} with the subject “Delete my data” and include the <strong>user code</strong> shown in Profile. We need it to know which data is yours, because we don’t store your name. We will do it within 30 days and confirm it to you.</p>
 <h2>What is deleted</h2><ul><li>Your identifier and the installation’s key.</li><li>The cruises you follow and your alerts.</li><li>The push token and language.</li></ul>
-<h2>What may be kept</h2><p>Purchase records held by Apple, Google or RevenueCat, and those tax rules require us to keep, for as long as the law says.</p>
+<h2>What may be kept</h2><p>Purchase records held by Apple or Google, and those tax rules require us to keep, for as long as the law says.</p>
 <h2>If you have Premium</h2><p>Deleting your data <strong>doesn’t cancel the subscription</strong>. Cancel it first in the <a href="https://apps.apple.com/account/subscriptions">App Store</a> or <a href="https://play.google.com/store/account/subscriptions">Google Play</a>.</p>`,
     },
   },

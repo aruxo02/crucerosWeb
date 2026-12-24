@@ -55,8 +55,7 @@ ${c.tiendas}
 </tbody></table></div>
 <p>No accedemos a tu ubicación, contactos, fotos, cámara ni micrófono. No vemos los datos de tu tarjeta: el pago lo gestionan Apple o Google. No tomamos decisiones automatizadas que te afecten legalmente.</p>
 <h2>Con quién se comparten</h2>
-<ul><li><strong>Apple y Google:</strong> cobran la suscripción y entregan las notificaciones.</li>
-<li><strong>RevenueCat:</strong> comprueba si tu suscripción está activa. Recibe tu identificador aleatorio y los datos de la compra.</li>
+<ul><li><strong>Apple y Google:</strong> cobran la suscripción, le dicen a la app si está activa y entregan las notificaciones.</li>
 <li><strong>Expo:</strong> envía las notificaciones. Recibe el código de notificaciones y el texto del aviso.</li>
 <li><strong>${c.v('alojamiento')}:</strong> aloja nuestro servidor.</li>
 <li><strong>Navieras:</strong> las fotos de los cruceros se cargan desde sus servidores, que reciben tu dirección IP. Si pulsas «Ir a la naviera», se abre su web y se aplica su política.</li></ul>
@@ -121,7 +120,7 @@ ${c.tiendas}
 <h2>Desde la app</h2><ol><li>Abre Cruisely y entra en <strong>Perfil</strong>.</li><li>Pulsa <strong>Eliminar mis datos</strong>.</li><li>Confirma. El borrado es inmediato y no se puede deshacer.</li></ol>
 <h2>Por correo</h2><p>Escribe a ${c.correo} con el asunto «Eliminar mis datos» e incluye el <strong>código de usuario</strong> que aparece en Perfil. Lo necesitamos para saber qué datos son tuyos, porque no guardamos tu nombre. Lo haremos en un máximo de 30 días y te lo confirmaremos.</p>
 <h2>Qué se borra</h2><ul><li>Tu identificador y la clave de la instalación.</li><li>Los cruceros que sigues y tus avisos.</li><li>El código de notificaciones y el idioma.</li></ul>
-<h2>Qué puede conservarse</h2><p>Los registros de compra que tengan Apple, Google o RevenueCat, y los que nos exijan las normas fiscales, durante el plazo que marque la ley.</p>
+<h2>Qué puede conservarse</h2><p>Los registros de compra que tengan Apple o Google, y los que nos exijan las normas fiscales, durante el plazo que marque la ley.</p>
 <h2>Si tienes Premium</h2><p>Borrar tus datos <strong>no cancela la suscripción</strong>. Cancélala antes en el <a href="https://apps.apple.com/account/subscriptions">App Store</a> o en <a href="https://play.google.com/store/account/subscriptions">Google Play</a>.</p>`,
     },
   },

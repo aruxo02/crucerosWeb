@@ -7,10 +7,10 @@
 - [ ] Pide a un abogado que revise la privacidad y los términos.
 
 ## 2. Terminar la app
-- [ ] Enlaces a Privacidad y Términos dentro de la app: en Perfil y en la pantalla de Premium. Lo exigen Apple y Google.
+- [x] Enlaces a Privacidad y Términos dentro de la app: en Perfil y en la pantalla de Premium. Lo exigen Apple y Google.
 - [ ] Botón «Eliminar mis datos» y código de usuario en Perfil. La web ya los explica, pero **la app todavía no los tiene**.
-- [ ] Compra real con RevenueCat. Ahora es simulada.
-- [ ] Quitar el bloque «Versión de prueba» de Perfil.
+- [x] Compra directa con Google Play y App Store, sin RevenueCat. Falta crear la suscripción `premium_monthly` en cada tienda y probar un cobro.
+- [x] El bloque «Versión de prueba» no sale si se compila sin `EXPO_PUBLIC_TEST_TOOLS`.
 - [ ] Sacar la clave de la API de la app, guardarla en el servidor y cambiarla.
 - [ ] Publicar el servidor de avisos.
 - [ ] Generar el `.aab` para Google Play y la versión de iPhone. La APK solo sirve para probar.

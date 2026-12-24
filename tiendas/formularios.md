@@ -1,6 +1,6 @@
 # Respuestas para los formularios de las tiendas
 
-Describen la app que se publicará: con tu servidor, avisos push y RevenueCat. La APK de prueba guarda casi todo en el móvil. Si cambias algo (por ejemplo, añades estadísticas o publicidad), cambia también estas respuestas y la política de privacidad.
+Describen la app que se publicará: con tu servidor y avisos push. La APK de prueba guarda casi todo en el móvil. Si cambias algo (por ejemplo, añades estadísticas o publicidad), cambia también estas respuestas y la política de privacidad.
 
 ## Direcciones
 
@@ -36,7 +36,7 @@ Todas van detrás de `https://aruxo02.github.io/crucerosWeb`.
 | Historial de compras | Sí | No | No | Funciones de la app |
 | Otras acciones (cruceros que sigue) | Sí | No | No | Funciones de la app |
 
-RevenueCat, Expo y el alojamiento trabajan por encargo tuyo; Google no cuenta eso como «compartir». Compruébalo con la guía de cada uno antes de enviar.
+Expo y el alojamiento trabajan por encargo tuyo; Google no cuenta eso como «compartir». Compruébalo con la guía de cada uno antes de enviar.
 
 ## Clasificación por edad
 
@@ -68,7 +68,6 @@ En los dos cuestionarios: sin violencia, sexo, drogas, apuestas, lenguaje ofensi
 | Precio base | 2,99 $ o 3,00 $, según lo que ofrezca la tienda |
 | Nombre | Cruisely Premium |
 | Descripción | Sigue cruceros sin límite y recibe avisos / Unlimited tracking and price alerts |
-| Derecho en RevenueCat | `premium` |
 
 ## Notas para quien revisa la app (en inglés)
 
